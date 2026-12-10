@@ -1,0 +1,13 @@
+# 비밀 값 - 절대 커밋하지 않기
+.env
+.env.*
+!.env.example
+*.env
+
+# 의존성·빌드 결과물
+node_modules/
+dist/
+
+# 로컬 도구 설정
+.claude/
+.DS_Store
