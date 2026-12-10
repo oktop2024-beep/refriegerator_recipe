@@ -11,3 +11,4 @@ dist/
 # 로컬 도구 설정
 .claude/
 .DS_Store
+.vercel/
